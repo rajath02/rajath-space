@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Sections taken off the site for now (work, writing, shelf). Kept locally, never published.
+parked/

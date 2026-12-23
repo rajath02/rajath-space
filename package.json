@@ -1,0 +1,21 @@
+{
+  "name": "rajath-space",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 4180",
+    "build": "next build",
+    "start": "npx serve out -l 4180"
+  },
+  "dependencies": {
+    "marked": "^14.1.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
